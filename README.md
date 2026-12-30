@@ -85,8 +85,8 @@ Sistem inventaris untuk kebutuhan gudang umum seperti ATK dan APD.
 ## GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=andriscreen&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="Statistik GitHub"/>
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=andriscreen&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Bahasa yang paling sering dipakai"/>
+  <img src="https://github-stats-extended.vercel.app/api?username=andriscreen&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Statistics"/>
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=andriscreen&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages"/>
 </div>
 
 <div align="center">
